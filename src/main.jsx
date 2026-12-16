@@ -1001,9 +1001,29 @@ function App() {
                 policies.
               </p>
               <p>
-                Saved place IDs stay in this browser. They do not sync across
-                devices. Previously loaded listings are kept in memory for this visit; refresh Saved to check the map again. No analytics
-                or advertising trackers are included.
+                Saved place IDs stay in this browser's local storage. They do not sync across
+                devices. Previously loaded listings are kept in memory for this visit; refresh Saved to check the map again.
+              </p>
+              <p>
+                Platewise shows ads through Google AdSense. Google may use
+                cookies and browser storage to serve and measure ads, including
+                personalized ads where allowed. See{" "}
+                <a
+                  href="https://policies.google.com/technologies/ads"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  how Google uses information
+                </a>{" "}
+                and manage personalization in{" "}
+                <a
+                  href="https://adssettings.google.com/"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  Google Ads Settings
+                </a>
+                .
               </p>
               <h3>Terms & data</h3>
               <p>
